@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BYN — Blood Donation Center</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-drop">
+      <div class="loader-fill"></div>
+    </div>
+    <p class="loader-text">BYN</p>
+  </div>
+
+  <!-- ═══════════════════════════ NAVBAR ═══════════════════════════ -->
+  <nav id="navbar">
+    <a href="#home" class="nav-logo">
+      <div class="logo-drop"></div>
+      <span class="logo-text">BY<em>N</em></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#blood-types">Blood Types</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#locations">Locations</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#donate" class="nav-cta">Donate Now</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mob-link">About</a>
+    <a href="#blood-types" class="mob-link">Blood Types</a>
+    <a href="#process" class="mob-link">Process</a>
+    <a href="#locations" class="mob-link">Locations</a>
+    <a href="#faq" class="mob-link">FAQ</a>
+    <a href="#donate" class="mob-cta">Donate Now</a>
+  </div>
+
+  <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-grid-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge" data-aos="fade-up">
+        <span class="badge-heart">♥</span> Save Lives Today
+      </div>
+      <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+        <span class="line">Every Drop</span>
+        <span class="line accent">Counts.</span>
+        <span class="line">Give Life.</span>
+      </h1>
+      <p class="hero-desc" data-aos="fade-up" data-aos-delay="200">
+        One donation can save up to <strong>three lives</strong>. Join thousands of heroes who make the world safer — one unit at a time. It only takes 30 minutes.
+      </p>
+      <div class="hero-actions" data-aos="fade-up" data-aos-delay="300">
+        <a href="#donate" class="btn-primary">
+          Schedule Donation
+          <svg viewBox="0 0 20 20" fill="none"><path d="M4 10h12M12 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#process" class="btn-ghost">
+          <span class="btn-circle">
+            <svg viewBox="0 0 20 20" fill="none"><path d="M4 10h12M12 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          How It Works
+        </a>
+      </div>
+      <div class="hero-stats" data-aos="fade-up" data-aos-delay="400">
+        <div class="stat">
+          <span class="stat-num" data-target="48000">0</span>
+          <span class="stat-label">Donors This Year</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">3×</span>
+          <span class="stat-label">Lives Per Donation</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">12</span>
+          <span class="stat-label">Centers Nationwide</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual" data-aos="fade-left" data-aos-delay="200">
+      <div class="visual-wrapper">
+        <div class="pulse-ring r1"></div>
+        <div class="pulse-ring r2"></div>
+        <div class="pulse-ring r3"></div>
+        <div class="orbit o1"><div class="orbit-dot"></div></div>
+        <div class="orbit o2"><div class="orbit-dot"></div></div>
+        <div class="blood-bag-rig">
+          <div class="bb-hanger"></div>
+          <div class="bb-port"></div>
+          <div class="bb-neck"></div>
+          <div class="bb-body">
+            <div class="bb-fill"></div>
+            <div class="bb-shine"></div>
+            <div class="bb-label">
+              <span>A+</span>
+              <small>Whole Blood</small>
+            </div>
+          </div>
+          <div class="bb-tube"></div>
+          <div class="bb-connector"></div>
+        </div>
+        <div class="floating-badge fb1">O− Critical</div>
+        <div class="floating-badge fb2">♥ 48K Saved</div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ TICKER ═══════════════════════════ -->
+  <div class="ticker">
+    <div class="ticker-track">
+      <span class="tick">🩸 O− Blood in Critical Need</span>
+      <span class="tick">✓ 12 Centers Open Today</span>
+      <span class="tick">⚡ Platelets Urgently Needed</span>
+      <span class="tick">🚶 Walk-ins Always Welcome</span>
+      <span class="tick">💊 Free Health Screening Included</span>
+      <span class="tick">🛡️ 100% Safe & Sterile Process</span>
+      <span class="tick">♥ Save Up to 3 Lives Per Donation</span>
+      <span class="tick">🩸 O− Blood in Critical Need</span>
+      <span class="tick">✓ 12 Centers Open Today</span>
+      <span class="tick">⚡ Platelets Urgently Needed</span>
+      <span class="tick">🚶 Walk-ins Always Welcome</span>
+      <span class="tick">💊 Free Health Screening Included</span>
+      <span class="tick">🛡️ 100% Safe & Sterile Process</span>
+      <span class="tick">♥ Save Up to 3 Lives Per Donation</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="section-label" data-aos="fade-up">Our Mission</div>
+          <h2 class="section-title" data-aos="fade-up" data-aos-delay="80">
+            Bridging the Gap<br>Between Donors<br><em>& Patients</em>
+          </h2>
+          <p class="about-desc" data-aos="fade-up" data-aos-delay="150">
+            LifeStream was founded on a single truth: blood cannot be manufactured. Every drop in our supply comes from a compassionate stranger choosing to give. We connect those heroes with the hospitals and patients who desperately need them.
+          </p>
+          <div class="about-features" data-aos="fade-up" data-aos-delay="220">
+            <div class="feat-item">
+              <div class="feat-icon">🏥</div>
+              <div>
+                <strong>Hospital Certified</strong>
+                <p>Partnered with 200+ hospitals across the country.</p>
+              </div>
+            </div>
+            <div class="feat-item">
+              <div class="feat-icon">🔬</div>
+              <div>
+                <strong>Lab Tested</strong>
+                <p>Every unit rigorously screened for 14+ pathogens.</p>
+              </div>
+            </div>
+            <div class="feat-item">
+              <div class="feat-icon">⚡</div>
+              <div>
+                <strong>Rapid Delivery</strong>
+                <p>Emergency blood dispatched within 2 hours of request.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-right" data-aos="fade-left" data-aos-delay="200">
+          <div class="about-card-stack">
+            <div class="acard acard-back"></div>
+            <div class="acard acard-mid"></div>
+            <div class="acard acard-front">
+              <div class="acard-icon">🩸</div>
+              <h3>1 in 3 People<br>Will Need Blood</h3>
+              <p>Whether surgery, cancer treatment, childbirth or accident — blood needs are universal. You could be next.</p>
+              <div class="acard-stat-row">
+                <div><span>144K</span><small>Lives saved</small></div>
+                <div><span>98%</span><small>Satisfaction</small></div>
+                <div><span>30min</span><small>Total time</small></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ BLOOD TYPES ═══════════════════════════ -->
+  <section class="blood-types-section" id="blood-types">
+    <div class="container">
+      <div class="section-header centered">
+        <div class="section-label" data-aos="fade-up">Blood Types</div>
+        <h2 class="section-title" data-aos="fade-up" data-aos-delay="80">What We Currently Need</h2>
+        <p class="section-sub" data-aos="fade-up" data-aos-delay="160">All types save lives — but some are in greater demand right now.</p>
+      </div>
+      <div class="bt-grid" data-aos="fade-up" data-aos-delay="200">
+
+        <div class="bt-card urgent">
+          <div class="bt-badge"><span class="blink-dot"></span> Critical</div>
+          <div class="bt-letter">O</div>
+          <div class="bt-rh">Negative</div>
+          <div class="bt-desc">Universal donor. Used in all emergencies. Highest demand nationwide.</div>
+          <div class="bt-bar"><div class="bt-fill" style="width:95%"></div></div>
+          <span class="bt-pct">95% Urgent</span>
+        </div>
+
+        <div class="bt-card featured">
+          <div class="bt-badge"><span class="blink-dot"></span> High Need</div>
+          <div class="bt-letter">O</div>
+          <div class="bt-rh">Positive</div>
+          <div class="bt-desc">Most common type. Compatible with all Rh+ groups. Always needed.</div>
+          <div class="bt-bar"><div class="bt-fill" style="width:85%"></div></div>
+          <span class="bt-pct">85% Urgent</span>
+        </div>
+
+        <div class="bt-card">
+          <div class="bt-letter">A</div>
+          <div class="bt-rh">Positive</div>
+          <div class="bt-desc">Second most common. Vital for A+ and AB+ recipients.</div>
+          <div class="bt-bar"><div class="bt-fill" style="width:55%"></div></div>
+          <span class="bt-pct">55% Need</span>
+        </div>
+
+        <div class="bt-card">
+          <div class="bt-letter">A</div>
+          <div class="bt-rh">Negative</div>
+          <div class="bt-desc">Rare and precious. Donates to all A and AB types.</div>
+          <div class="bt-bar"><div class="bt-fill" style="width:70%"></div></div>
+          <span class="bt-pct">70% Need</span>
+        </div>
+
+        <div class="bt-card">
+          <div class="bt-letter">B</div>
+          <div class="bt-rh">Positive</div>
+          <div class="bt-desc">Less common but vital. B+ and AB+ recipients rely on this.</div>
+          <div class="bt-bar"><div class="bt-fill" style="width:60%"></div></div>
+          <span class="bt-pct">60% Need</span>
+        </div>
+
+        <div class="bt-card">
+          <div class="bt-letter">B</div>
+          <div class="bt-rh">Negative</div>
+          <div class="bt-desc">Very rare. Invaluable for emergencies and neonatal care.</div>
+          <div class="bt-bar"><div class="bt-fill" style="width:75%"></div></div>
+          <span class="bt-pct">75% Need</span>
+        </div>
+
+        <div class="bt-card">
+          <div class="bt-letter">AB</div>
+          <div class="bt-rh">Positive</div>
+          <div class="bt-desc">Universal plasma donor. AB+ plasma helps every blood type.</div>
+          <div class="bt-bar"><div class="bt-fill" style="width:45%"></div></div>
+          <span class="bt-pct">45% Need</span>
+        </div>
+
+        <div class="bt-card">
+          <div class="bt-badge"><span class="blink-dot"></span> Rare</div>
+          <div class="bt-letter">AB</div>
+          <div class="bt-rh">Negative</div>
+          <div class="bt-desc">Rarest of all. Universal plasma/platelet donor. Exceptionally valuable.</div>
+          <div class="bt-bar"><div class="bt-fill" style="width:80%"></div></div>
+          <span class="bt-pct">80% Need</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ PROCESS ═══════════════════════════ -->
+  <section class="process-section" id="process">
+    <div class="container">
+      <div class="section-header centered">
+        <div class="section-label light" data-aos="fade-up">The Process</div>
+        <h2 class="section-title light" data-aos="fade-up" data-aos-delay="80">Simple. Safe. Significant.</h2>
+        <p class="section-sub light" data-aos="fade-up" data-aos-delay="160">Your 30-minute journey. Every step is comfortable, clear, and supported.</p>
+      </div>
+      <div class="process-timeline" data-aos="fade-up" data-aos-delay="200">
+        <div class="timeline-line"></div>
+
+        <div class="process-step">
+          <div class="ps-number">01</div>
+          <div class="ps-icon">📋</div>
+          <div class="ps-content">
+            <h3>Registration</h3>
+            <p>Quick check-in with your ID. Complete a short confidential health questionnaire. Takes under 5 minutes.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="ps-number">02</div>
+          <div class="ps-icon">🩺</div>
+          <div class="ps-content">
+            <h3>Health Screening</h3>
+            <p>Free mini health check — blood pressure, pulse, hemoglobin levels. Your safety is our priority.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="ps-number">03</div>
+          <div class="ps-icon">🩸</div>
+          <div class="ps-content">
+            <h3>Donation</h3>
+            <p>Sterile, comfortable reclining chair. The actual draw takes 8–10 minutes. Virtually painless with our trained staff.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="ps-number">04</div>
+          <div class="ps-icon">☕</div>
+          <div class="ps-content">
+            <h3>Recovery Lounge</h3>
+            <p>Relax with complimentary snacks and drinks. Rest 10–15 minutes. You've earned it, hero.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ IMPACT ═══════════════════════════ -->
+  <section class="impact-section">
+    <div class="container">
+      <div class="impact-grid">
+        <div class="impact-left">
+          <div class="section-label" data-aos="fade-up">Our Impact</div>
+          <h2 class="section-title" data-aos="fade-up" data-aos-delay="80">Numbers That<br>Tell Stories</h2>
+          <p class="section-sub" data-aos="fade-up" data-aos-delay="160">Behind each figure is a real person — a child, a parent, someone given more time because a stranger chose to give.</p>
+          <a href="#donate" class="btn-primary" style="margin-top:32px;display:inline-flex;" data-aos="fade-up" data-aos-delay="240">Become a Donor</a>
+        </div>
+        <div class="impact-right">
+          <div class="impact-metrics">
+            <div class="imp-card" data-aos="zoom-in" data-aos-delay="100">
+              <span class="imp-num" data-target="144000">0</span>
+              <span class="imp-label">Lives saved this year</span>
+              <div class="imp-bar"><div class="imp-fill" style="width:92%"></div></div>
+            </div>
+            <div class="imp-card" data-aos="zoom-in" data-aos-delay="180">
+              <span class="imp-num">98%</span>
+              <span class="imp-label">Donor satisfaction rate</span>
+              <div class="imp-bar"><div class="imp-fill" style="width:98%"></div></div>
+            </div>
+            <div class="imp-card" data-aos="zoom-in" data-aos-delay="260">
+              <span class="imp-num">30min</span>
+              <span class="imp-label">Average visit duration</span>
+              <div class="imp-bar"><div class="imp-fill" style="width:30%"></div></div>
+            </div>
+            <div class="imp-card" data-aos="zoom-in" data-aos-delay="340">
+              <span class="imp-num">200+</span>
+              <span class="imp-label">Partner hospitals served</span>
+              <div class="imp-bar"><div class="imp-fill" style="width:80%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ DONATE FORM ═══════════════════════════ -->
+  <section class="form-section" id="donate">
+    <div class="container">
+      <div class="form-layout">
+
+        <div class="form-info-side">
+          <div class="section-label" data-aos="fade-up">Schedule Now</div>
+          <h2 class="section-title" data-aos="fade-up" data-aos-delay="80">Book Your<br>Donation Slot</h2>
+          <p class="section-sub" data-aos="fade-up" data-aos-delay="160">Choose a time that works for you. Walk-ins also welcome at all locations.</p>
+
+          <div class="eligibility-cards" data-aos="fade-up" data-aos-delay="240">
+            <div class="eli-card">
+              <div class="eli-icon">✓</div>
+              <div>
+                <strong>Eligibility</strong>
+                <p>Age 17+, 110 lbs minimum, no illness in past 2 weeks.</p>
+              </div>
+            </div>
+            <div class="eli-card">
+              <div class="eli-icon">💧</div>
+              <div>
+                <strong>Prepare</strong>
+                <p>Stay hydrated, eat beforehand, wear loose sleeves.</p>
+              </div>
+            </div>
+            <div class="eli-card">
+              <div class="eli-icon">🔒</div>
+              <div>
+                <strong>100% Safe</strong>
+                <p>All equipment is single-use. Zero infection risk.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card" data-aos="fade-left" data-aos-delay="200">
+          <div class="form-card-header">
+            <h3>Reserve Your Spot</h3>
+            <p>Takes under 2 minutes to schedule.</p>
+          </div>
+          <form id="donateForm" novalidate>
+            <div class="field-group">
+              <label>Full Name</label>
+              <input type="text" name="name" placeholder="John Smith" required />
+              <span class="field-error">Please enter your full name.</span>
+            </div>
+            <div class="field-row">
+              <div class="field-group">
+                <label>Date of Birth</label>
+                <input type="date" name="dob" required />
+                <span class="field-error">Required.</span>
+              </div>
+              <div class="field-group">
+                <label>Blood Type</label>
+                <select name="blood_type">
+                  <option value="">Unknown / Unsure</option>
+                  <option>O Positive</option>
+                  <option>O Negative</option>
+                  <option>A Positive</option>
+                  <option>A Negative</option>
+                  <option>B Positive</option>
+                  <option>B Negative</option>
+                  <option>AB Positive</option>
+                  <option>AB Negative</option>
+                </select>
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field-group">
+                <label>Phone Number</label>
+                <input type="tel" name="phone" placeholder="+1 (555) 000-0000" required />
+                <span class="field-error">Please enter a valid phone.</span>
+              </div>
+              <div class="field-group">
+                <label>Email Address</label>
+                <input type="email" name="email" placeholder="john@email.com" required />
+                <span class="field-error">Please enter a valid email.</span>
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field-group">
+                <label>Preferred Date</label>
+                <input type="date" name="pref_date" required />
+                <span class="field-error">Required.</span>
+              </div>
+              <div class="field-group">
+                <label>Preferred Time</label>
+                <select name="pref_time">
+                  <option>9:00 AM</option><option>10:00 AM</option>
+                  <option>11:00 AM</option><option>12:00 PM</option>
+                  <option>1:00 PM</option><option>2:00 PM</option>
+                  <option>3:00 PM</option><option>4:00 PM</option>
+                </select>
+              </div>
+            </div>
+            <div class="field-group">
+              <label>Nearest Center</label>
+              <select name="center">
+                <option>Downtown Medical Center</option>
+                <option>Westside Community Hub</option>
+                <option>Northpark Donation Center</option>
+                <option>Eastside Blood Bank</option>
+              </select>
+            </div>
+            <button type="submit" class="form-submit" id="formSubmit">
+              <span class="submit-icon">♥</span>
+              <span class="submit-text">Confirm My Donation Slot</span>
+              <span class="submit-loader" hidden>⟳</span>
+            </button>
+          </form>
+          <div class="form-success" id="formSuccess" hidden>
+            <div class="success-icon">✓</div>
+            <h4>Slot Confirmed!</h4>
+            <p>We'll send a reminder 24 hours before your appointment. Thank you for being a hero.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ TESTIMONIALS ═══════════════════════════ -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header centered">
+        <div class="section-label light" data-aos="fade-up">Stories</div>
+        <h2 class="section-title light" data-aos="fade-up" data-aos-delay="80">Donors Share<br>Their Experience</h2>
+      </div>
+    </div>
+    <div class="testi-track-wrapper">
+      <div class="testi-track" id="testiTrack">
+        <div class="testi-card">
+          <span class="testi-quote">"</span>
+          <p>I've been donating for 8 years. Staff always makes you feel like a hero. My O− blood has saved 24 lives so far — that number keeps me coming back.</p>
+          <div class="testi-author">
+            <div class="ta-avatar">MR</div>
+            <div><strong>Marcus Rivera</strong><small>Donor since 2016</small><span>★★★★★</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <span class="testi-quote">"</span>
+          <p>My daughter needed an emergency transfusion. I donate every 56 days now to honor the system that saved her life. This center changed everything for our family.</p>
+          <div class="testi-author">
+            <div class="ta-avatar">SJ</div>
+            <div><strong>Sarah Johnson</strong><small>Regular donor</small><span>★★★★★</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <span class="testi-quote">"</span>
+          <p>Genuinely surprised by how painless the whole thing was. The free health check alone is worth the visit. Found out my blood pressure had improved!</p>
+          <div class="testi-author">
+            <div class="ta-avatar">DK</div>
+            <div><strong>David Kim</strong><small>3-time donor</small><span>★★★★★</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <span class="testi-quote">"</span>
+          <p>As an AB− donor, my plasma helps literally anyone. The staff explained this to me and I nearly cried. There's real power in that knowledge.</p>
+          <div class="testi-author">
+            <div class="ta-avatar">AM</div>
+            <div><strong>Aisha Mensah</strong><small>Plasma donor</small><span>★★★★★</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <span class="testi-quote">"</span>
+          <p>Was nervous the first time but the nurses walk you through everything. Now I bring friends every month. It's a ritual I genuinely look forward to.</p>
+          <div class="testi-author">
+            <div class="ta-avatar">TN</div>
+            <div><strong>Tomás Navarro</strong><small>Donor for 2 years</small><span>★★★★★</span></div>
+          </div>
+        </div>
+        <!-- duplicates for infinite scroll -->
+        <div class="testi-card">
+          <span class="testi-quote">"</span>
+          <p>I've been donating for 8 years. Staff always makes you feel like a hero. My O− blood has saved 24 lives so far — that number keeps me coming back.</p>
+          <div class="testi-author">
+            <div class="ta-avatar">MR</div>
+            <div><strong>Marcus Rivera</strong><small>Donor since 2016</small><span>★★★★★</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <span class="testi-quote">"</span>
+          <p>My daughter needed an emergency transfusion. I donate every 56 days now to honor the system that saved her life. This center changed everything.</p>
+          <div class="testi-author">
+            <div class="ta-avatar">SJ</div>
+            <div><strong>Sarah Johnson</strong><small>Regular donor</small><span>★★★★★</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <span class="testi-quote">"</span>
+          <p>Genuinely surprised by how painless the whole thing was. The free health check alone is worth the visit.</p>
+          <div class="testi-author">
+            <div class="ta-avatar">DK</div>
+            <div><strong>David Kim</strong><small>3-time donor</small><span>★★★★★</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <span class="testi-quote">"</span>
+          <p>As an AB− donor, my plasma helps literally anyone. The staff explained this to me and I nearly cried. There's real power in that knowledge.</p>
+          <div class="testi-author">
+            <div class="ta-avatar">AM</div>
+            <div><strong>Aisha Mensah</strong><small>Plasma donor</small><span>★★★★★</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <span class="testi-quote">"</span>
+          <p>Was nervous the first time but the nurses walk you through everything. Now I bring friends every month.</p>
+          <div class="testi-author">
+            <div class="ta-avatar">TN</div>
+            <div><strong>Tomás Navarro</strong><small>Donor for 2 years</small><span>★★★★★</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ LOCATIONS ═══════════════════════════ -->
+  <section class="locations-section" id="locations">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-label" data-aos="fade-up">Find Us</div>
+          <h2 class="section-title" data-aos="fade-up" data-aos-delay="80">Donation Centers<br>Near You</h2>
+        </div>
+        <p class="section-sub" data-aos="fade-up" data-aos-delay="160" style="max-width:320px;text-align:right;">12 locations across the city. Walk-ins always welcome at every center.</p>
+      </div>
+      <div class="loc-grid">
+
+        <div class="loc-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="loc-map">
+            <div class="loc-grid-bg"></div>
+            <div class="loc-pin">📍</div>
+            <div class="loc-open-badge">Open Now</div>
+          </div>
+          <div class="loc-body">
+            <h4>Downtown Medical Center</h4>
+            <p>421 Main Street, Suite 100<br>New York, NY 10001</p>
+            <div class="loc-meta">
+              <span class="loc-hours"><span class="open-dot"></span>Mon–Sat · 7am–7pm</span>
+              <span class="loc-tag">Walk-ins</span>
+            </div>
+            <a href="#donate" class="loc-btn">Book Here →</a>
+          </div>
+        </div>
+
+        <div class="loc-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="loc-map">
+            <div class="loc-grid-bg"></div>
+            <div class="loc-pin">📍</div>
+            <div class="loc-open-badge">Open Now</div>
+          </div>
+          <div class="loc-body">
+            <h4>Westside Community Hub</h4>
+            <p>88 West Park Avenue<br>Brooklyn, NY 11201</p>
+            <div class="loc-meta">
+              <span class="loc-hours"><span class="open-dot"></span>Daily · 8am–8pm</span>
+              <span class="loc-tag">Mobile Unit</span>
+            </div>
+            <a href="#donate" class="loc-btn">Book Here →</a>
+          </div>
+        </div>
+
+        <div class="loc-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="loc-map">
+            <div class="loc-grid-bg"></div>
+            <div class="loc-pin">📍</div>
+            <div class="loc-open-badge">Open Now</div>
+          </div>
+          <div class="loc-body">
+            <h4>Northpark Donation Center</h4>
+            <p>2200 Northern Blvd, Floor 3<br>Queens, NY 11357</p>
+            <div class="loc-meta">
+              <span class="loc-hours"><span class="open-dot"></span>Mon–Fri · 9am–6pm</span>
+              <span class="loc-tag">Platelets</span>
+            </div>
+            <a href="#donate" class="loc-btn">Book Here →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FAQ ═══════════════════════════ -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="faq-layout">
+        <div class="faq-left">
+          <div class="section-label" data-aos="fade-up">FAQ</div>
+          <h2 class="section-title" data-aos="fade-up" data-aos-delay="80">Common<br>Questions</h2>
+          <p class="section-sub" data-aos="fade-up" data-aos-delay="160">Still unsure? Here are honest answers to what first-time donors ask most.</p>
+          <a href="tel:18005550000" class="faq-phone" data-aos="fade-up" data-aos-delay="240">
+            <span>📞</span> Call us: 1-800-555-BLOOD
+          </a>
+        </div>
+        <div class="faq-list" data-aos="fade-left" data-aos-delay="200">
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              Does donating blood hurt?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Most donors feel only a brief pinch when the needle is inserted — similar to a blood test. The donation itself is completely painless. Our phlebotomists are trained to make every visit as comfortable as possible.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              How often can I donate blood?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p>You can donate whole blood every 56 days. Platelets can be donated every 7 days (up to 24 times/year). Plasma every 28 days. Your body replenishes blood volume within 24 hours.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              What are the eligibility requirements?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p>You must be at least 17 years old (16 with parental consent in some states), weigh at least 110 lbs, and be in good general health with no cold or fever in the past 2 weeks.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              Can I donate if I'm on medication?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Many medications don't prevent donation — including blood pressure medication, birth control, and most antibiotics. Our health screeners will review your specific medications during check-in.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              Is it safe? Can I catch anything?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Completely safe. Every needle and collection set is sterile, individually packaged, and used exactly once — then destroyed. There is zero risk of infection from donating at our accredited centers.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              What should I do after donating?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Relax 10–15 minutes in our recovery lounge, enjoy the complimentary snacks, drink extra fluids for 24–48 hours, and avoid strenuous exercise for the rest of the day. Most donors feel completely normal within an hour.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ CTA BANNER ═══════════════════════════ -->
+  <section class="cta-section">
+    <div class="cta-particles" id="ctaParticles"></div>
+    <div class="cta-inner" data-aos="fade-up">
+      <div class="cta-badge">♥ You Can Make a Difference</div>
+      <h2 class="cta-title">Be Someone's<br>Second Chance</h2>
+      <p class="cta-desc">Right now, someone in a hospital is waiting. Your 30-minute commitment could be the turning point in their story.</p>
+      <div class="cta-actions">
+        <a href="#donate" class="cta-btn-white">
+          <span>♥</span> Schedule My Donation
+        </a>
+        <a href="tel:18005550000" class="cta-btn-outline">Call 1-800-555-BLOOD</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="footer-drop"></div>
+            <span>Life<em>Stream</em></span>
+          </div>
+          <p>Connecting generous donors with those in critical need. Every drop counts toward a healthier community.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Donate</h5>
+          <ul>
+            <li><a href="#">Schedule Appointment</a></li>
+            <li><a href="#">Walk-In Locations</a></li>
+            <li><a href="#">Blood Types Needed</a></li>
+            <li><a href="#">Platelet Donation</a></li>
+            <li><a href="#">Plasma Donation</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Resources</h5>
+          <ul>
+            <li><a href="#">Eligibility Guide</a></li>
+            <li><a href="#">What to Expect</a></li>
+            <li><a href="#">After Donation Care</a></li>
+            <li><a href="#">Blood FAQs</a></li>
+            <li><a href="#">For Hospitals</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="#">Our Mission</a></li>
+            <li><a href="#">News & Updates</a></li>
+            <li><a href="#">Partner With Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 LifeStream Blood Donation Center. All rights reserved.</span>
+        <div class="footer-cert">♥ Accredited Blood Center</div>
+        <span>Privacy · Terms · Accessibility</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Emergency Float -->
+  <a href="tel:18005550000" class="emergency-float" id="emergencyFloat">
+    <span class="ef-heart">♥</span>
+    <span>Emergency: 1-800-555-BLOOD</span>
+  </a>
+
+  <!-- Back to Top -->
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
